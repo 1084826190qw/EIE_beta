@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">GoldemTime</string>
+    <string name="app_description">Tu compañero para una vida saludable</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_block">Bloqueo</string>
+    <string name="nav_stats">Estadísticas</string>
+    <string name="nav_habits">Hábitos</string>
+    <string name="nav_profile">Perfil</string>
+    
+    <!-- Home Screen -->
+    <string name="home_welcome">¡Bienvenido a tu compañero para una vida saludable!</string>
+    <string name="home_tiktok_accesses">Accesos TikTok</string>
+    <string name="home_habits_today">Hábitos hoy</string>
+    <string name="home_tiktok_blocked">TikTok Bloqueado</string>
+    <string name="home_tiktok_available">TikTok Disponible</string>
+    <string name="home_block_active">Bloqueo activo según horario configurado</string>
+    <string name="home_no_restrictions">No hay restricciones activas</string>
+    <string name="home_todays_habits">Hábitos de hoy</string>
+    <string name="home_quick_actions">Acciones rápidas</string>
+    <string name="home_configure_block">Configurar Bloqueo</string>
+    <string name="home_view_habits">Ver Hábitos</string>
+    
+    <!-- Block Schedule Screen -->
+    <string name="block_title">Bloqueo de TikTok</string>
+    <string name="block_subtitle">Configura los horarios de bloqueo para cada día de la semana</string>
+    <string name="block_enable">Activar bloqueo</string>
+    <string name="block_enable_desc">Habilita o deshabilita el bloqueo de TikTok</string>
+    <string name="block_schedule_by_day">Horarios por día</string>
+    <string name="block_save_config">Guardar Configuración</string>
+    <string name="block_current_status">Estado actual</string>
+    <string name="block_currently_blocked">TikTok Bloqueado</string>
+    <string name="block_currently_available">TikTok Disponible</string>
+    <string name="block_active_message">El bloqueo está activo según el horario configurado</string>
+    <string name="block_no_restrictions_message">No hay restricciones activas en este momento</string>
+    
+    <!-- Days of week -->
+    <string name="monday">Lunes</string>
+    <string name="tuesday">Martes</string>
+    <string name="wednesday">Miércoles</string>
+    <string name="thursday">Jueves</string>
+    <string name="friday">Viernes</string>
+    <string name="saturday">Sábado</string>
+    <string name="sunday">Domingo</string>
+    
+    <!-- Time picker -->
+    <string name="time_picker_title">Seleccionar hora</string>
+    <string name="time_picker_hour">Hora</string>
+    <string name="time_picker_minute">Minuto</string>
+    <string name="time_picker_start">Inicio</string>
+    <string name="time_picker_end">Fin</string>
+    <string name="time_picker_ok">Aceptar</string>
+    <string name="time_picker_cancel">Cancelar</string>
+    
+    <!-- Usage Stats Screen -->
+    <string name="stats_title">Estadísticas de Uso</string>
+    <string name="stats_subtitle">Monitorea tu actividad en TikTok</string>
+    <string name="stats_total_accesses">Total Accesos</string>
+    <string name="stats_days_with_usage">Días con Uso</string>
+    <string name="stats_today">Hoy</string>
+    <string name="stats_accesses">Accesos</string>
+    <string name="stats_last_access">Último acceso</string>
+    <string name="stats_usage_history">Historial de uso</string>
+    <string name="stats_no_data">No hay datos de uso</string>
+    <string name="stats_no_data_desc">Los datos aparecerán aquí cuando uses TikTok</string>
+    
+    <!-- Habits Screen -->
+    <string name="habits_title">Hábitos Saludables</string>
+    <string name="habits_subtitle">Recomendaciones diarias para una vida saludable</string>
+    <string name="habits_select_day">Seleccionar día</string>
+    <string name="habits_progress">Progreso del día</string>
+    <string name="habits_completed_of">de</string>
+    <string name="habits_completed">completados</string>
+    <string name="habits_recommended">Hábitos recomendados</string>
+    <string name="habits_no_habits">No hay hábitos para este día</string>
+    <string name="habits_no_habits_desc">Los hábitos se generarán automáticamente</string>
+    <string name="habits_add_custom">Agregar hábito personalizado</string>
+    
+    <!-- Habit categories -->
+    <string name="habit_category_exercise">🏃‍♂️ Ejercicio</string>
+    <string name="habit_category_wellness">🌱 Bienestar</string>
+    <string name="habit_category_recreation">🎨 Recreación</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_title">Perfil de Usuario</string>
+    <string name="profile_subtitle">Gestiona tu información personal</string>
+    <string name="profile_welcome">¡Bienvenido!</string>
+    <string name="profile_welcome_desc">Crea tu perfil para comenzar a usar GoldemTime</string>
+    <string name="profile_create">Crear Perfil</string>
+    <string name="profile_personal_info">Información Personal</string>
+    <string name="profile_name">Nombre</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_age">Edad</string>
+    <string name="profile_goals">Objetivos</string>
+    <string name="profile_edit">Editar Perfil</string>
+    <string name="profile_app_stats">Estadísticas de la App</string>
+    <string name="profile_days_using_app">Días usando la app</string>
+    <string name="profile_habits_completed">Hábitos completados</string>
+    <string name="profile_settings">Configuración</string>
+    <string name="profile_notifications">Notificaciones</string>
+    <string name="profile_notifications_desc">Configurar recordatorios de hábitos</string>
+    <string name="profile_backup">Respaldo de datos</string>
+    <string name="profile_backup_desc">Sincronizar con la nube (próximamente)</string>
+    <string name="profile_help">Ayuda y soporte</string>
+    <string name="profile_help_desc">Obtener ayuda con la aplicación</string>
+    
+    <!-- User form -->
+    <string name="user_form_create">Crear Perfil</string>
+    <string name="user_form_edit">Editar Perfil</string>
+    <string name="user_form_name">Nombre</string>
+    <string name="user_form_email">Email</string>
+    <string name="user_form_age">Edad (opcional)</string>
+    <string name="user_form_goals">Objetivos (opcional)</string>
+    <string name="user_form_save">Guardar</string>
+    <string name="user_form_cancel">Cancelar</string>
+    
+    <!-- Common -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="loading">Cargando...</string>
+    <string name="error">Error</string>
+    <string name="success">Éxito</string>
+</resources>
